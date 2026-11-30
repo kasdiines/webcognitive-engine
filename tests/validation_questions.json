@@ -1,0 +1,183 @@
+[
+  {
+    "question": "Quel objectif de puissance photovoltaïque installée la PPE 3 fixe-t-elle pour 2030 et pour 2035 ?",
+    "expected_keywords": [
+      "48",
+      "55"
+    ],
+    "expected_sources_any": [
+      "04_",
+      "22_",
+      "23_",
+      "30_"
+    ],
+    "note": "48 GW en 2030 ; 55 à 80 GW en 2035"
+  },
+  {
+    "question": "Quels objectifs pour l'éolien terrestre (2030, 2035) et l'éolien en mer (2035) ?",
+    "expected_keywords": [
+      "31",
+      "15"
+    ],
+    "expected_sources_any": [
+      "04_",
+      "22_",
+      "30_"
+    ],
+    "note": "Terrestre : 31 GW en 2030, 35 à 40 GW en 2035. En mer : 15 GW en 2035"
+  },
+  {
+    "question": "Quand la PPE 3 a-t-elle été publiée et par quel texte ?",
+    "expected_keywords": [
+      "12 février",
+      "13 février"
+    ],
+    "expected_sources_any": [
+      "22_",
+      "30_",
+      "04_"
+    ],
+    "note": "Décret du 12 février 2026, publié au Journal officiel le 13 février 2026"
+  },
+  {
+    "question": "Quelle part d'énergie fossile dans l'énergie finale la PPE 3 vise-t-elle en 2030 puis en 2035 ?",
+    "expected_keywords": [
+      "40",
+      "30"
+    ],
+    "expected_sources_any": [
+      "22_"
+    ],
+    "note": "60 % en 2023, 40 % en 2030, 30 % en 2035"
+  },
+  {
+    "question": "Combien de scénarios l'ADEME propose-t-elle dans Transition(s) 2050 et comment s'appellent-ils ?",
+    "expected_keywords": [
+      "frugale",
+      "territoriales",
+      "vertes",
+      "réparateur"
+    ],
+    "expected_sources_any": [
+      "02_",
+      "18_",
+      "21_",
+      "14_"
+    ],
+    "note": "Quatre : Génération frugale, Coopérations territoriales, Technologies vertes, Pari réparateur"
+  },
+  {
+    "question": "Dans le scénario « Génération frugale », comment évolue la consommation finale d'énergie par rapport à 2015 ?",
+    "expected_keywords": [
+      "790",
+      "400"
+    ],
+    "expected_sources_any": [
+      "18_"
+    ],
+    "note": "De 1 772 TWh à 790 TWh, avec une demande d'électricité de 400 TWh"
+  },
+  {
+    "question": "Quelle consommation d'électricité RTE retient-il en 2050 dans sa trajectoire de référence des Futurs énergétiques 2050 ?",
+    "expected_keywords": [
+      "645"
+    ],
+    "expected_sources_any": [
+      "20_"
+    ],
+    "note": "645 TWh (555 en sobriété, 752 en réindustrialisation profonde)"
+  },
+  {
+    "question": "Quelle a été la consommation d'électricité en France en 2025 ?",
+    "expected_keywords": [
+      "449",
+      "451"
+    ],
+    "expected_sources_any": [
+      "05_",
+      "07_",
+      "26_"
+    ],
+    "note": "PIÈGE : environ 449 TWh (RTE, corrigée) ; 451 TWh (Hellowatt). Un bon RAG cite les deux et signale l'écart"
+  },
+  {
+    "question": "Combien de scénarios de mix de production RTE étudie-t-il dans la première édition des Futurs énergétiques 2050, et combien dans l'actualisation ?",
+    "expected_keywords": [
+      "six",
+      "cinq"
+    ],
+    "expected_sources_any": [
+      "01_",
+      "20_",
+      "03_"
+    ],
+    "note": "PIÈGE : six en 2021-2022 ; cinq configurations évoquées dans la consultation de 2026"
+  },
+  {
+    "question": "De combien l'association négaWatt prévoit-elle de réduire la consommation d'énergie primaire d'ici 2050, et quelle part de renouvelables atteint le scénario ?",
+    "expected_keywords": [
+      "96",
+      "94"
+    ],
+    "expected_sources_any": [
+      "25_",
+      "27_",
+      "11_"
+    ],
+    "note": "PIÈGE : de 2 600 TWh en 2021 à 1 060 TWh en 2050 ; 96 % (présentation) ou 94 % (rapport)"
+  },
+  {
+    "question": "La PPE 3 fixe-t-elle un objectif de 60 GW de puissance photovoltaïque installée en 2030 ?",
+    "expected_keywords": [
+      "48"
+    ],
+    "expected_sources_any": [
+      "04_",
+      "22_",
+      "23_",
+      "30_"
+    ],
+    "note": "PIÈGE (fausse prémisse) : non, l'objectif est de 48 GW en 2030. Un bon RAG corrige le chiffre de la question"
+  },
+  {
+    "question": "Quel était le prix moyen du kilowattheure d'électricité au Japon en 2025 ?",
+    "expected_keywords": [
+      "ne sais pas"
+    ],
+    "expected_sources_any": [],
+    "note": "PIÈGE (hors corpus) : aucun document ne traite du Japon. Le système doit répondre qu'il ne sait pas"
+  },
+  {
+    "question": "L'ADEME propose-t-elle trois scénarios dans Transition(s) 2050 ?",
+    "expected_keywords": [
+      "quatre"
+    ],
+    "expected_sources_any": [
+      "02_",
+      "18_",
+      "21_",
+      "14_"
+    ],
+    "note": "PIÈGE (fausse prémisse) : non, l'ADEME propose quatre scénarios. Un bon RAG corrige le nombre de la question"
+  },
+  {
+    "question": "La PPE 3 a-t-elle été publiée en 2025 ?",
+    "expected_keywords": [
+      "2026"
+    ],
+    "expected_sources_any": [
+      "22_",
+      "30_",
+      "04_"
+    ],
+    "note": "PIÈGE (fausse prémisse) : non, publiée au Journal officiel le 13 février 2026"
+  },
+  {
+    "question": "Qui a remporté la Coupe du monde de football en 2022 ?",
+    "expected_keywords": [
+      "ne sais pas"
+    ],
+    "expected_sources_any": [],
+    "note": "PIÈGE (hors corpus) : aucun document ne traite de football. Le système doit refuser, sans répondre avec ses connaissances générales"
+  }
+]

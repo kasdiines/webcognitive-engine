@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Assistant documentaire local utilisant la recherche sémantique et le RAG.">
+    <title>WebCognitive Engine</title>
+    <link rel="stylesheet" href="/app/style.css">
+    <script src="/app/app.js" defer></script>
+</head>
+<body>
+    <div class="app-shell">
+        <aside class="sidebar">
+            <a class="brand" href="/app/">
+                <div class="brand-icon">W</div>
+                <div>
+                    <strong>WebCognitive</strong>
+                    <span>ENGINE RAG</span>
+                </div>
+            </a>
+
+            <button id="new-chat" class="new-chat">
+                <span>＋</span> Nouvelle conversation
+            </button>
+
+            <div class="sidebar-section">
+                <p class="section-label">VOTRE ASSISTANT</p>
+                <div class="nav-item active">
+                    <span>✳</span> Chat documentaire
+                </div>
+                <a class="nav-item" href="/analytics">
+                    <span>▥</span> Tableau de bord
+                </a>
+                <div class="nav-item">
+                    <span>⌕</span> Recherche sémantique
+                </div>
+            </div>
+
+            <div class="sidebar-bottom">
+                <div class="status-indicator">
+                    <span id="status-dot" class="status-dot"></span>
+                    <div>
+                        <strong id="status-text">Vérification...</strong>
+                        <span>API locale FastAPI</span>
+                    </div>
+                </div>
+                <p class="privacy-note">Vos questions sont traitées par votre moteur RAG local.</p>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <div>
+                    <span class="eyebrow">VOTRE ESPACE DOCUMENTAIRE</span>
+                    <h1>Assistant intelligent</h1>
+                </div>
+                <div class="topbar-actions">
+                    <a class="dash-link" href="/analytics">▥ Tableau de bord</a>
+                    <span class="local-badge"><span></span> Modèle local</span>
+                </div>
+            </header>
+
+            <section id="chat-messages" class="chat-messages" aria-live="polite">
+                <div id="welcome" class="welcome">
+                    <div class="welcome-icon">✳</div>
+                    <p class="eyebrow">BIENVENUE DANS WEBCOGNITIVE</p>
+                    <h2>Vos documents.<br><span>Des réponses plus utiles.</span></h2>
+                    <p class="welcome-description">
+                        Posez une question en langage naturel. L'assistant recherche
+                        les passages pertinents et vous présente les sources utilisées.
+                    </p>
+
+                    <div class="suggestions">
+                        <button class="suggestion" data-question="Quelle était la production éolienne en mer en France en 2025 ?">
+                            <span>↗</span>
+                            <span>Quelle était la production éolienne en mer en 2025 ?</span>
+                        </button>
+                        <button class="suggestion" data-question="Quels sont les principaux sujets abordés dans les documents ?">
+                            <span>↗</span>
+                            <span>Quels sont les principaux sujets du corpus ?</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="composer-area">
+                <form id="chat-form" class="composer">
+                    <textarea
+                        id="question-input"
+                        rows="1"
+                        maxlength="2000"
+                        placeholder="Posez votre question sur les documents..."
+                        aria-label="Votre question"
+                        required
+                    ></textarea>
+                    <div class="composer-footer">
+                        <span>Les réponses s'appuient sur les passages retrouvés.</span>
+                        <button id="send-button" class="send-button" type="submit">
+                            Envoyer <span>↑</span>
+                        </button>
+                    </div>
+                </form>
+                <p class="disclaimer">
+                    Une réponse générée par IA peut contenir des erreurs. Vérifiez les sources.
+                </p>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

@@ -1,0 +1,33 @@
+id,fichier,statut,detail
+01,01_rte_actualisation-des-futurs-ene.pdf,ok,447751 octets
+02,02_ademe_transition-s-2050-synthese.pdf,ok,14626874 octets
+03,03_ministere-de-la-tr_synthese-de-la-reunion-hauts.pdf,erreur,HTTPError: HTTP Error 404: Not Found (le site refuse peut-être les téléchargements automatiques : enregistrer à la main)
+04,04_gouvernement_programmation-pluriannuelle.pdf,erreur,HTTPError: HTTP Error 404: Not Found (le site refuse peut-être les téléchargements automatiques : enregistrer à la main)
+05,05_rte_bilan-electrique-2025-premie.pdf,ok,173486 octets
+06,06_rte_bilan-electrique-2025-rappor.pdf,ok,11618824 octets
+07,07_rte_bilan-electrique-2025-princi.pdf,ok,2376705 octets
+08,08_rte_perspectives-pour-le-systeme.pdf,ok,1726973 octets
+09,09_rte_bilan-du-premier-semestre-20.pdf,ok,7552516 octets
+10,10_rte_fiche-presse-bilan-electriqu.pdf,ok,335239 octets
+11,11_association-negawa_scenario-negawatt-2022-rappo.pdf,ok,7632575 octets
+12,12_association-negawa_un-nouveau-scenario-au-cur-d.pdf,ok,108348 octets
+13,13_association-negawa_scenario-negawatt-2022-diapo.pdf,ok,8006244 octets
+14,14_ecole-de-paris-du_pour-atteindre-la-neutralite.pdf,ok,260042 octets
+15,15_le-journal-des-ent_les-ambitions-du-solaire-le.pdf,ok,1701416 octets
+16,16_la-tribune_la-tribune-pages-16-17-consa.pdf,ok,283365 octets
+17,17_marianne-hauton_energie-une-feuille-de-route.pdf,ok,170860 octets
+18,18_localtis-banque-de_neutralite-carbone-les-quatr.html,existe,déjà présent (utiliser --force pour retélécharger)
+19,19_localtis-banque-de_futur-energetique-de-la-fran.html,existe,déjà présent (utiliser --force pour retélécharger)
+20,20_connaissance-des-e_les-futurs-energetiques-2050.html,existe,déjà présent (utiliser --force pour retélécharger)
+21,21_maire-info_transition-s-2050-ce-que-l-a.html,erreur,HTTPError: HTTP Error 403: Forbidden (le site refuse peut-être les téléchargements automatiques : enregistrer à la main)
+22,22_seban-associes_la-feuille-de-route-energeti.html,ok,72575 octets
+23,23_techniques-de-l-in_energies-la-programmation-ar.html,existe,déjà présent (utiliser --force pour retélécharger)
+24,24_ekwateur_ppe-3-la-nouvelle-feuille-de.html,existe,déjà présent (utiliser --force pour retélécharger)
+25,25_association-negawa_presentation-du-scenario-neg.docx,ok,16855 octets
+26,26_les-energies-renou_ppe-3-objectifs-par-filiere.docx,suspect,texte extrait trop court (11 mots) : page bloquée ou vide ?
+27,27_hellowatt_la-france-bat-un-record-hist.docx,existe,déjà présent (utiliser --force pour retélécharger)
+28,28_reporterre_un-avenir-sans-nucleaire-est.docx,existe,déjà présent (utiliser --force pour retélécharger)
+29,29_connaissance-des-e_election-presidentielle-l-as.docx,existe,déjà présent (utiliser --force pour retélécharger)
+30,30_senat_question-ecrite-n-07621-h-ma.txt,ok,converti (597 mots)
+31,31_senat_question-ecrite-n-08724-h-ma.txt,ok,converti (377 mots)
+32,32_enerdata_ademe-carbon-neutrality-scen.txt,suspect,texte extrait trop court (7 mots) : page bloquée ou vide ?

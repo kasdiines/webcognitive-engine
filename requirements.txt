@@ -1,0 +1,7 @@
+pdfplumber>=0.11
+pypdf>=4.0
+beautifulsoup4>=4.12
+lxml>=5.0
+python-docx>=1.1
+# pour les tests des PDF uniquement
+reportlab>=4.0

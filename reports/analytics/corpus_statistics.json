@@ -1,0 +1,38 @@
+{
+  "chunk_file": "data\\chunks\\chunks_500_100.jsonl",
+  "number_of_documents": 30,
+  "number_of_chunks": 6532,
+  "average_chunk_length": 434.56,
+  "minimum_chunk_length": 165,
+  "maximum_chunk_length": 499,
+  "formats": {
+    "pdf": 17,
+    "html": 7,
+    "docx": 4,
+    "txt": 2
+  },
+  "keywords_occurrences": {
+    "énergie": 1472,
+    "électricité": 1174,
+    "éolien": 352,
+    "solaire": 360,
+    "nucléaire": 647,
+    "hydrogène": 248,
+    "carbone": 712,
+    "renouvelable": 297,
+    "consommation": 1657,
+    "production": 2066
+  },
+  "documents_containing_keywords": {
+    "énergie": 28,
+    "électricité": 30,
+    "éolien": 23,
+    "solaire": 19,
+    "nucléaire": 24,
+    "carbone": 26,
+    "consommation": 30,
+    "production": 29,
+    "hydrogène": 17,
+    "renouvelable": 18
+  }
+}

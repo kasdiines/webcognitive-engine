@@ -1,0 +1,640 @@
+{
+  "documents": 30,
+  "chunks": 6532,
+  "avgLength": 434.56,
+  "minLength": 165,
+  "maxLength": 499,
+  "formats": {
+    "pdf": 17,
+    "html": 7,
+    "docx": 4,
+    "txt": 2
+  },
+  "keywordOccurrences": {
+    "énergie": 2213,
+    "électricité": 1203,
+    "éolien": 658,
+    "solaire": 442,
+    "nucléaire": 775,
+    "hydrogène": 248,
+    "carbone": 783,
+    "renouvelable": 816,
+    "consommation": 1922,
+    "production": 2117
+  },
+  "keywordDocuments": {
+    "énergie": 29,
+    "électricité": 30,
+    "éolien": 24,
+    "solaire": 20,
+    "nucléaire": 25,
+    "hydrogène": 17,
+    "carbone": 26,
+    "renouvelable": 27,
+    "consommation": 30,
+    "production": 29
+  },
+  "histogram": {
+    "start": 160,
+    "step": 20,
+    "counts": [
+      2,
+      1,
+      2,
+      3,
+      0,
+      0,
+      9,
+      266,
+      347,
+      324,
+      383,
+      424,
+      490,
+      485,
+      773,
+      1152,
+      1871
+    ]
+  },
+  "docs": [
+    {
+      "title": "Documents administratifs. – Année 2026. – N° 3",
+      "file": "04_gouvernement_programmation-pluriannuelle.pdf",
+      "format": "pdf",
+      "chunks": 2948,
+      "chars": 1258150,
+      "keywords": {
+        "énergie": 1099,
+        "électricité": 387,
+        "éolien": 174,
+        "solaire": 70,
+        "nucléaire": 247,
+        "hydrogène": 102,
+        "carbone": 361,
+        "renouvelable": 358,
+        "consommation": 705,
+        "production": 622
+      }
+    },
+    {
+      "title": "11 association-negawa scenario-negawatt-2022-rappo",
+      "file": "11_association-negawa_scenario-negawatt-2022-rappo.pdf",
+      "format": "pdf",
+      "chunks": 1124,
+      "chars": 490668,
+      "keywords": {
+        "énergie": 344,
+        "électricité": 112,
+        "éolien": 94,
+        "solaire": 40,
+        "nucléaire": 156,
+        "hydrogène": 60,
+        "carbone": 73,
+        "renouvelable": 152,
+        "consommation": 235,
+        "production": 325
+      }
+    },
+    {
+      "title": "06 rte bilan-electrique-2025-rappor",
+      "file": "06_rte_bilan-electrique-2025-rappor.pdf",
+      "format": "pdf",
+      "chunks": 1028,
+      "chars": 467187,
+      "keywords": {
+        "énergie": 174,
+        "électricité": 364,
+        "éolien": 196,
+        "solaire": 169,
+        "nucléaire": 169,
+        "hydrogène": 10,
+        "carbone": 74,
+        "renouvelable": 54,
+        "consommation": 472,
+        "production": 641
+      }
+    },
+    {
+      "title": "02 ademe transition-s-2050-synthese",
+      "file": "02_ademe_transition-s-2050-synthese.pdf",
+      "format": "pdf",
+      "chunks": 355,
+      "chars": 157034,
+      "keywords": {
+        "énergie": 125,
+        "électricité": 50,
+        "éolien": 5,
+        "solaire": 2,
+        "nucléaire": 4,
+        "hydrogène": 48,
+        "carbone": 98,
+        "renouvelable": 31,
+        "consommation": 143,
+        "production": 87
+      }
+    },
+    {
+      "title": "09 rte bilan-du-premier-semestre-20",
+      "file": "09_rte_bilan-du-premier-semestre-20.pdf",
+      "format": "pdf",
+      "chunks": 152,
+      "chars": 66773,
+      "keywords": {
+        "énergie": 9,
+        "électricité": 53,
+        "éolien": 52,
+        "solaire": 49,
+        "nucléaire": 27,
+        "hydrogène": 2,
+        "carbone": 5,
+        "renouvelable": 18,
+        "consommation": 65,
+        "production": 131
+      }
+    },
+    {
+      "title": "07 rte bilan-electrique-2025-princi",
+      "file": "07_rte_bilan-electrique-2025-princi.pdf",
+      "format": "pdf",
+      "chunks": 126,
+      "chars": 55989,
+      "keywords": {
+        "énergie": 37,
+        "électricité": 85,
+        "éolien": 41,
+        "solaire": 40,
+        "nucléaire": 11,
+        "hydrogène": 2,
+        "carbone": 15,
+        "renouvelable": 10,
+        "consommation": 57,
+        "production": 112
+      }
+    },
+    {
+      "title": "14 ecole-de-paris-du pour-atteindre-la-neutralite",
+      "file": "14_ecole-de-paris-du_pour-atteindre-la-neutralite.pdf",
+      "format": "pdf",
+      "chunks": 109,
+      "chars": 45053,
+      "keywords": {
+        "énergie": 21,
+        "électricité": 7,
+        "éolien": 3,
+        "solaire": 0,
+        "nucléaire": 0,
+        "hydrogène": 1,
+        "carbone": 37,
+        "renouvelable": 1,
+        "consommation": 26,
+        "production": 10
+      }
+    },
+    {
+      "title": "13 association-negawa scenario-negawatt-2022-diapo",
+      "file": "13_association-negawa_scenario-negawatt-2022-diapo.pdf",
+      "format": "pdf",
+      "chunks": 73,
+      "chars": 33974,
+      "keywords": {
+        "énergie": 45,
+        "électricité": 3,
+        "éolien": 12,
+        "solaire": 0,
+        "nucléaire": 15,
+        "hydrogène": 1,
+        "carbone": 19,
+        "renouvelable": 30,
+        "consommation": 18,
+        "production": 19
+      }
+    },
+    {
+      "title": "01 rte actualisation-des-futurs-ene",
+      "file": "01_rte_actualisation-des-futurs-ene.pdf",
+      "format": "pdf",
+      "chunks": 57,
+      "chars": 25021,
+      "keywords": {
+        "énergie": 27,
+        "électricité": 13,
+        "éolien": 3,
+        "solaire": 3,
+        "nucléaire": 10,
+        "hydrogène": 0,
+        "carbone": 20,
+        "renouvelable": 9,
+        "consommation": 14,
+        "production": 10
+      }
+    },
+    {
+      "title": "15 le-journal-des-ent les-ambitions-du-solaire-le",
+      "file": "15_le-journal-des-ent_les-ambitions-du-solaire-le.pdf",
+      "format": "pdf",
+      "chunks": 57,
+      "chars": 24179,
+      "keywords": {
+        "énergie": 18,
+        "électricité": 3,
+        "éolien": 0,
+        "solaire": 30,
+        "nucléaire": 1,
+        "hydrogène": 0,
+        "carbone": 0,
+        "renouvelable": 6,
+        "consommation": 13,
+        "production": 5
+      }
+    },
+    {
+      "title": "03 ministere-de-la-tr synthese-de-la-reunion-hauts",
+      "file": "03_ministere-de-la-tr_synthese-de-la-reunion-hauts.pdf",
+      "format": "pdf",
+      "chunks": 55,
+      "chars": 23395,
+      "keywords": {
+        "énergie": 66,
+        "électricité": 17,
+        "éolien": 4,
+        "solaire": 4,
+        "nucléaire": 15,
+        "hydrogène": 3,
+        "carbone": 11,
+        "renouvelable": 22,
+        "consommation": 23,
+        "production": 34
+      }
+    },
+    {
+      "title": "Perspectives pour le système électrique pour l'hiver 2025-2026",
+      "file": "08_rte_perspectives-pour-le-systeme.pdf",
+      "format": "pdf",
+      "chunks": 52,
+      "chars": 24415,
+      "keywords": {
+        "énergie": 2,
+        "électricité": 21,
+        "éolien": 7,
+        "solaire": 4,
+        "nucléaire": 23,
+        "hydrogène": 0,
+        "carbone": 3,
+        "renouvelable": 5,
+        "consommation": 27,
+        "production": 21
+      }
+    },
+    {
+      "title": "La feuille de route énergétique nationale 2026-2035 enfin dévoilée : publication de la troisième Programmation Pluriannuelle de l’Energie - SEBAN AVOCATS",
+      "file": "22_seban-associes_la-feuille-de-route-energeti.html",
+      "format": "html",
+      "chunks": 43,
+      "chars": 18044,
+      "keywords": {
+        "énergie": 34,
+        "électricité": 12,
+        "éolien": 3,
+        "solaire": 6,
+        "nucléaire": 10,
+        "hydrogène": 0,
+        "carbone": 5,
+        "renouvelable": 18,
+        "consommation": 10,
+        "production": 10
+      }
+    },
+    {
+      "title": "PPE3 : feuille de route énergétique 2025-2035 pour les pros",
+      "file": "24_ekwateur_ppe-3-la-nouvelle-feuille-de.html",
+      "format": "html",
+      "chunks": 39,
+      "chars": 16024,
+      "keywords": {
+        "énergie": 31,
+        "électricité": 9,
+        "éolien": 7,
+        "solaire": 2,
+        "nucléaire": 5,
+        "hydrogène": 2,
+        "carbone": 2,
+        "renouvelable": 14,
+        "consommation": 6,
+        "production": 10
+      }
+    },
+    {
+      "title": "Neutralité carbone : les quatre scénarios de \"transition(s)\" de l'Ademe pour 2050",
+      "file": "18_localtis-banque-de_neutralite-carbone-les-quatr.html",
+      "format": "html",
+      "chunks": 35,
+      "chars": 15071,
+      "keywords": {
+        "énergie": 13,
+        "électricité": 5,
+        "éolien": 0,
+        "solaire": 0,
+        "nucléaire": 0,
+        "hydrogène": 3,
+        "carbone": 21,
+        "renouvelable": 0,
+        "consommation": 15,
+        "production": 5
+      }
+    },
+    {
+      "title": "12 association-negawa un-nouveau-scenario-au-cur-d",
+      "file": "12_association-negawa_un-nouveau-scenario-au-cur-d.pdf",
+      "format": "pdf",
+      "chunks": 33,
+      "chars": 13674,
+      "keywords": {
+        "énergie": 14,
+        "électricité": 1,
+        "éolien": 2,
+        "solaire": 0,
+        "nucléaire": 1,
+        "hydrogène": 1,
+        "carbone": 7,
+        "renouvelable": 13,
+        "consommation": 4,
+        "production": 4
+      }
+    },
+    {
+      "title": "17 marianne-hauton energie-une-feuille-de-route",
+      "file": "17_marianne-hauton_energie-une-feuille-de-route.pdf",
+      "format": "pdf",
+      "chunks": 33,
+      "chars": 14050,
+      "keywords": {
+        "énergie": 24,
+        "électricité": 6,
+        "éolien": 5,
+        "solaire": 1,
+        "nucléaire": 9,
+        "hydrogène": 2,
+        "carbone": 1,
+        "renouvelable": 4,
+        "consommation": 11,
+        "production": 9
+      }
+    },
+    {
+      "title": "Un avenir sans nucléaire est possible, selon Négawatt",
+      "file": "28_reporterre_un-avenir-sans-nucleaire-est.docx",
+      "format": "docx",
+      "chunks": 33,
+      "chars": 13822,
+      "keywords": {
+        "énergie": 13,
+        "électricité": 4,
+        "éolien": 11,
+        "solaire": 1,
+        "nucléaire": 8,
+        "hydrogène": 4,
+        "carbone": 4,
+        "renouvelable": 10,
+        "consommation": 16,
+        "production": 8
+      }
+    },
+    {
+      "title": "Les « Futurs énergétiques 2050 » de RTE en infographies",
+      "file": "20_connaissance-des-e_les-futurs-energetiques-2050.html",
+      "format": "html",
+      "chunks": 29,
+      "chars": 12295,
+      "keywords": {
+        "énergie": 19,
+        "électricité": 11,
+        "éolien": 5,
+        "solaire": 1,
+        "nucléaire": 16,
+        "hydrogène": 4,
+        "carbone": 13,
+        "renouvelable": 11,
+        "consommation": 17,
+        "production": 7
+      }
+    },
+    {
+      "title": "16 la-tribune la-tribune-pages-16-17-consa",
+      "file": "16_la-tribune_la-tribune-pages-16-17-consa.pdf",
+      "format": "pdf",
+      "chunks": 28,
+      "chars": 12540,
+      "keywords": {
+        "énergie": 9,
+        "électricité": 2,
+        "éolien": 9,
+        "solaire": 6,
+        "nucléaire": 11,
+        "hydrogène": 0,
+        "carbone": 0,
+        "renouvelable": 4,
+        "consommation": 4,
+        "production": 0
+      }
+    },
+    {
+      "title": "Énergies : la programmation arrive enfin… par décret",
+      "file": "23_techniques-de-l-in_energies-la-programmation-ar.html",
+      "format": "html",
+      "chunks": 25,
+      "chars": 10393,
+      "keywords": {
+        "énergie": 21,
+        "électricité": 5,
+        "éolien": 7,
+        "solaire": 3,
+        "nucléaire": 6,
+        "hydrogène": 0,
+        "carbone": 0,
+        "renouvelable": 12,
+        "consommation": 8,
+        "production": 6
+      }
+    },
+    {
+      "title": "Futur énergétique de la France : nucléaire et renouvelables, le \"en même temps\" de RTE",
+      "file": "19_localtis-banque-de_futur-energetique-de-la-fran.html",
+      "format": "html",
+      "chunks": 24,
+      "chars": 9723,
+      "keywords": {
+        "énergie": 8,
+        "électricité": 5,
+        "éolien": 4,
+        "solaire": 5,
+        "nucléaire": 15,
+        "hydrogène": 2,
+        "carbone": 4,
+        "renouvelable": 13,
+        "consommation": 8,
+        "production": 5
+      }
+    },
+    {
+      "title": "Publication de la PPE3",
+      "file": "21_blog-landot_publication-de-la-ppe3.html",
+      "format": "html",
+      "chunks": 13,
+      "chars": 5678,
+      "keywords": {
+        "énergie": 12,
+        "électricité": 5,
+        "éolien": 7,
+        "solaire": 0,
+        "nucléaire": 1,
+        "hydrogène": 1,
+        "carbone": 1,
+        "renouvelable": 1,
+        "consommation": 4,
+        "production": 5
+      }
+    },
+    {
+      "title": "Crise de la filière des énergies renouvelables provoquée par les atermoiements de l'État",
+      "file": "30_senat_question-ecrite-n-07621-h-ma.txt",
+      "format": "txt",
+      "chunks": 13,
+      "chars": 5100,
+      "keywords": {
+        "énergie": 16,
+        "électricité": 2,
+        "éolien": 4,
+        "solaire": 0,
+        "nucléaire": 0,
+        "hydrogène": 0,
+        "carbone": 1,
+        "renouvelable": 6,
+        "consommation": 1,
+        "production": 5
+      }
+    },
+    {
+      "title": "La France bat un record historique, mais un obstacle persiste",
+      "file": "27_hellowatt_la-france-bat-un-record-hist.docx",
+      "format": "docx",
+      "chunks": 12,
+      "chars": 4815,
+      "keywords": {
+        "énergie": 6,
+        "électricité": 9,
+        "éolien": 0,
+        "solaire": 3,
+        "nucléaire": 2,
+        "hydrogène": 0,
+        "carbone": 1,
+        "renouvelable": 0,
+        "consommation": 3,
+        "production": 2
+      }
+    },
+    {
+      "title": "Élection présidentielle : l’association négaWatt présente ses propositions",
+      "file": "29_connaissance-des-e_election-presidentielle-l-as.docx",
+      "format": "docx",
+      "chunks": 9,
+      "chars": 3656,
+      "keywords": {
+        "énergie": 5,
+        "électricité": 2,
+        "éolien": 0,
+        "solaire": 0,
+        "nucléaire": 8,
+        "hydrogène": 0,
+        "carbone": 2,
+        "renouvelable": 3,
+        "consommation": 3,
+        "production": 3
+      }
+    },
+    {
+      "title": "25 association-negawa presentation-du-scenario-neg",
+      "file": "25_association-negawa_presentation-du-scenario-neg.docx",
+      "format": "docx",
+      "chunks": 8,
+      "chars": 3215,
+      "keywords": {
+        "énergie": 7,
+        "électricité": 1,
+        "éolien": 0,
+        "solaire": 0,
+        "nucléaire": 2,
+        "hydrogène": 0,
+        "carbone": 1,
+        "renouvelable": 2,
+        "consommation": 2,
+        "production": 1
+      }
+    },
+    {
+      "title": "Bilan électrique 2025 – Auvergne-Rhône-Alpes",
+      "file": "10_rte_fiche-presse-bilan-electriqu.pdf",
+      "format": "pdf",
+      "chunks": 7,
+      "chars": 3183,
+      "keywords": {
+        "énergie": 0,
+        "électricité": 2,
+        "éolien": 1,
+        "solaire": 3,
+        "nucléaire": 3,
+        "hydrogène": 0,
+        "carbone": 0,
+        "renouvelable": 3,
+        "consommation": 7,
+        "production": 12
+      }
+    },
+    {
+      "title": "Crise de la filière des énergies renouvelables provoquée par les atermoiements de l'État",
+      "file": "31_senat_question-ecrite-n-08724-h-ma.txt",
+      "format": "txt",
+      "chunks": 7,
+      "chars": 3020,
+      "keywords": {
+        "énergie": 12,
+        "électricité": 2,
+        "éolien": 2,
+        "solaire": 0,
+        "nucléaire": 0,
+        "hydrogène": 0,
+        "carbone": 1,
+        "renouvelable": 6,
+        "consommation": 1,
+        "production": 3
+      }
+    },
+    {
+      "title": "Bilan électrique 2025, premières tendances",
+      "file": "05_rte_bilan-electrique-2025-premie.pdf",
+      "format": "pdf",
+      "chunks": 5,
+      "chars": 2388,
+      "keywords": {
+        "énergie": 2,
+        "électricité": 5,
+        "éolien": 0,
+        "solaire": 0,
+        "nucléaire": 0,
+        "hydrogène": 0,
+        "carbone": 3,
+        "renouvelable": 0,
+        "consommation": 4,
+        "production": 5
+      }
+    }
+  ],
+  "source": "data/chunks/chunks_500_100.jsonl",
+  "vectorStore": {
+    "collection": "webcognitive_documents",
+    "vectors": 6532,
+    "dimension": 384,
+    "metric": "l2",
+    "matchesChunks": true
+  }
+}

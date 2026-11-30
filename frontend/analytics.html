@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebCognitive – Tableau de bord</title>
+    <link rel="stylesheet" href="/app/style.css">
+    <link rel="stylesheet" href="/app/analytics.css">
+    <script src="/app/analytics.js" defer></script>
+</head>
+<body>
+    <div class="app-shell">
+        <aside class="sidebar">
+            <a class="brand" href="/app/">
+                <div class="brand-icon">W</div>
+                <div>
+                    <strong>WebCognitive</strong>
+                    <span>ENGINE RAG</span>
+                </div>
+            </a>
+
+            <a class="new-chat nav-button" href="/app/">
+                <span>＋</span> Nouvelle conversation
+            </a>
+
+            <div class="sidebar-section">
+                <p class="section-label">VOTRE ASSISTANT</p>
+                <a class="nav-item" href="/app/"><span>✳</span> Chat documentaire</a>
+                <a class="nav-item active" href="/analytics"><span>▥</span> Tableau de bord</a>
+            </div>
+
+            <div class="sidebar-bottom">
+                <p class="privacy-note">Statistiques calculées localement à partir des segments indexés.</p>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <div>
+                    <span class="eyebrow">VOTRE ESPACE DOCUMENTAIRE</span>
+                    <h1>Tableau de bord du corpus</h1>
+                </div>
+                <span class="local-badge"><span></span> Corpus chargé</span>
+            </header>
+
+            <div class="dashboard">
+                <p class="dash-intro">
+                    Vue d’ensemble des documents indexés sur la transition énergétique en France :
+                    ce qu’ils contiennent, comment ils sont découpés et quels thèmes ils couvrent.
+                </p>
+
+                <section class="kpi-grid" id="kpis" aria-label="Chiffres clés"></section>
+
+                <section class="panel insights" id="insights" aria-label="Points d’attention"></section>
+
+                <section class="grid-2">
+                    <article class="panel">
+                        <header class="panel-head">
+                            <h2>Formats de documents</h2>
+                            <p>Répartition des fichiers par type.</p>
+                        </header>
+                        <div class="donut-wrap" id="formats"></div>
+                    </article>
+
+                    <article class="panel">
+                        <header class="panel-head">
+                            <h2>Thèmes dans le corpus</h2>
+                            <div class="tabs" role="tablist" id="keyword-tabs">
+                                <button class="tab active" role="tab" data-mode="occurrences">Occurrences</button>
+                                <button class="tab" role="tab" data-mode="documents">Documents</button>
+                            </div>
+                        </header>
+                        <div class="bars" id="keywords"></div>
+                    </article>
+                </section>
+
+                <section class="panel">
+                    <header class="panel-head">
+                        <h2>Longueur des segments</h2>
+                        <p>Nombre de segments par tranche de 20 caractères. La plupart se situent entre 400 et 500 caractères.</p>
+                    </header>
+                    <div id="histogram"></div>
+                </section>
+
+                <section class="panel" id="themes-panel" hidden>
+                    <header class="panel-head">
+                        <h2>Thèmes par document</h2>
+                        <p>Intensité de chaque mot-clé dans les 12 documents les plus volumineux
+                        (occurrences pour 1 000 caractères). Plus la case est foncée, plus le thème est marqué.</p>
+                    </header>
+                    <div class="heat-scroll">
+                        <table class="heatmap" id="heatmap"></table>
+                    </div>
+                </section>
+
+                <section class="panel">
+                    <header class="panel-head">
+                        <h2>Documents indexés</h2>
+                        <p id="table-count"></p>
+                    </header>
+
+                    <div class="table-tools">
+                        <input id="doc-search" type="search" placeholder="Rechercher un document…" aria-label="Rechercher un document">
+                        <div class="chips" id="format-filter" role="group" aria-label="Filtrer par format"></div>
+                    </div>
+
+                    <div class="table-scroll">
+                        <table class="docs-table">
+                            <thead>
+                                <tr>
+                                    <th><button class="sort" data-key="title">Document</button></th>
+                                    <th><button class="sort" data-key="format">Format</button></th>
+                                    <th><button class="sort active" data-key="chunks">Segments ↓</button></th>
+                                    <th><button class="sort" data-key="chars">Caractères</button></th>
+                                </tr>
+                            </thead>
+                            <tbody id="docs-body"></tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <footer class="dash-footer" id="dash-footer"></footer>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

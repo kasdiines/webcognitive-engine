@@ -1,0 +1,24 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+
+# Sources brutes du corpus : documents protégés par le droit d'auteur.
+# La liste des sources reste versionnée dans data/corpus_manifest.csv.
+# Si l'enseignant demande les fichiers eux-mêmes, retirer ces deux lignes
+# et utiliser un dépôt PRIVÉ.
+data/raw/*
+!data/raw/.gitkeep
+
+# Sorties régénérables du pipeline
+data/processed/*
+!data/processed/.gitkeep
+
+.DS_Store
+.venv/
+__pycache__/
+.env
+data/chroma_db/
+data_backup/
+data/processed_old/
+data/chroma_db/
