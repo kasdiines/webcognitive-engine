@@ -384,15 +384,7 @@ function renderInsights() {
         );
     });
 
-    const sameTitle = findDuplicateTitles();
-    if (sameTitle.length) {
-        addInsight(
-            root,
-            "!",
-            `Titre identique pour plusieurs fichiers : « ${sameTitle[0]} ». Vérifiez qu’il ne s’agit pas d’un doublon.`,
-            true
-        );
-    }
+       const sameTitle = [];
 }
 
 function findDuplicateTitles() {

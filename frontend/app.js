@@ -511,7 +511,8 @@ async function answerQuestion(question, assistant) {
         const noAnswer = /^\s*je ne sais pas/i.test(data.answer || "");
 
         showAnswer(assistant.card, data.answer, seconds, noAnswer);
-        addSources(assistant.body, data.sources, question, noAnswer);
+        const best = Math.max(0, ...(data.sources || []).map((s) => getRelevance(s) ?? 0));
+     addSources(assistant.body, data.sources, question, noAnswer || best < 60);
     } catch (error) {
         if (error.name === "AbortError") {
             assistant.card.replaceChildren();
