@@ -35,6 +35,8 @@ Le corpus porte sur la **transition énergétique en France** : bilans électriq
 
 Les sources sont des publications institutionnelles et associatives (RTE, ADEME, négaWatt, ministère, presse spécialisée).
 
+**Sources prévues et corpus indexé.** Le manifeste (`data/corpus_manifest.csv`) liste 32 sources. Deux ont été écartées après contrôle qualité (n° 26 et 32 : texte extrait trop court, page bloquée) ; la source 21, bloquée au téléchargement (erreur 403), a été remplacée par une autre page sur la PPE 3. Le corpus indexé compte donc 30 documents. Le détail du téléchargement est dans `data/download_report.csv`.
+
 ## 2. Fonctionnalités
 
 - **Ingestion** des documents (PDF, HTML, Word, texte), nettoyage et découpage en segments.
